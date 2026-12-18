@@ -1,0 +1,12 @@
+# example values only, never commit real identifiers or credentials.
+# config.yaml and fields.json are gitignored.
+
+# List of string separators that may appear between a label and its value.
+# Example: [" ", ": ", " - "]
+separators:
+  - ": "
+  - " - "
+
+# Fail‑closed toggle: when true, any unexpected situation (missing expected,
+# empty after strip, etc.) forces a non‑zero exit code.
+fail_closed: true
